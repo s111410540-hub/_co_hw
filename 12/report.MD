@@ -11,7 +11,7 @@
 ## 模組架構
 以下會根據系統的架構，從底層開始講，由下往上去說明整個Jack OS
 
-![image](12\image.png)
+![image](image.png)
 
 
 ### 記憶體分配
